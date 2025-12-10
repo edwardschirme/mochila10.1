@@ -74,7 +74,10 @@ public class App {
     /**
      * EXAMEN:
      * 1) Explica qué responsabilidad tiene la clase App en comparación con las clases del paquete core.
+     *Tiene la funcion de ejecutar la interfaz, asi mismo llamar a los metodos que se encuentran en el paquete core para que empieze la parte de los calculos.
      * 2) ¿Por qué es buena idea validar la entrada del usuario? Da un ejemplo de caso borde.
+     *Para que no se obtengan valores incorrectos, lo cual puede provocar un crasheo.
      * 3) Si quisieras agregar una nueva opción de menú, ¿qué pasos seguirías en esta clase y en core?
+     *Primero se debe agregar en el switch principal de app.java, luego en el printMenu, y por ultimo generar un metodo que se pueda llamar del controller.
      */
 }

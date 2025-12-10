@@ -17,20 +17,13 @@ import java.util.List;
  *  - Mostrar items
  *  - Reiniciar a los predeterminados
  *
- * ==============================================================
- * NOTA: Todo lo agregado está claramente marcado como (NUEVO)
- * ==============================================================
  */
 public class ItemManager10 {
 
-    // ==============================================================
-    //  (NUEVO) Lista de items en memoria
-    // ==============================================================
+    //Lista de items en memoria
     private final List<Item> items = new ArrayList<>();
 
-    // ==============================================================
-    //  (NUEVO) Lista fija de ítems predeterminados
-    // ==============================================================
+    //Lista fija de ítems predeterminados
     private final List<Item> predeterminados = List.of(
             new Item("Laptop", 3, 1200),
             new Item("Libro", 1, 300),
@@ -95,4 +88,5 @@ public class ItemManager10 {
         items.clear();
         items.addAll(predeterminados);
     }
+
 }
